@@ -1,0 +1,13 @@
+# Flutter / Dart
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.iml
+.idea/
+.gradle/
+local.properties
+
+# Secrets: never commit your API keys
+lib/config/api_keys.dart

@@ -1,0 +1,295 @@
+[
+ {
+  "id": "sweet_drink",
+  "keywords": [
+   "hot chocolate",
+   "hot choco",
+   "cocoa",
+   "milkshake",
+   "shake",
+   "cold coffee",
+   "frappe",
+   "cold drink",
+   "coke",
+   "pepsi",
+   "soda",
+   "soft drink",
+   "energy drink",
+   "sweet lassi",
+   "juice"
+  ],
+  "tags": [
+   "sugary_drink"
+  ],
+  "options": [
+   {
+    "name": "Chai or coffee with no sugar",
+    "kcal": 40
+   },
+   {
+    "name": "Cocoa powder + cinnamon in warm toned milk, no sugar",
+    "kcal": 100
+   },
+   {
+    "name": "Buttermilk (chaas)",
+    "kcal": 40
+   },
+   {
+    "name": "Coconut water",
+    "kcal": 45
+   },
+   {
+    "name": "Lemon water with a pinch of salt",
+    "kcal": 10
+   },
+   {
+    "name": "Black coffee or green tea",
+    "kcal": 5
+   }
+  ]
+ },
+ {
+  "id": "sweets",
+  "keywords": [
+   "sweet",
+   "mithai",
+   "gulab jamun",
+   "jalebi",
+   "ice cream",
+   "chocolate",
+   "cake",
+   "pastry",
+   "dessert",
+   "halwa",
+   "laddu",
+   "rasgulla",
+   "kheer",
+   "donut",
+   "cookies",
+   "biscuit",
+   "sugar"
+  ],
+  "tags": [
+   "sweet"
+  ],
+  "options": [
+   {
+    "name": "A banana or apple with 5 almonds",
+    "kcal": 140
+   },
+   {
+    "name": "2 dates with 5 almonds",
+    "kcal": 80
+   },
+   {
+    "name": "2 squares of dark chocolate",
+    "kcal": 110
+   },
+   {
+    "name": "Greek yogurt with fruit, no sugar",
+    "kcal": 120
+   },
+   {
+    "name": "Fruit chaat with chaat masala",
+    "kcal": 90
+   },
+   {
+    "name": "Warm turmeric milk, no sugar",
+    "kcal": 110
+   }
+  ]
+ },
+ {
+  "id": "fried",
+  "keywords": [
+   "samosa",
+   "kachori",
+   "pakora",
+   "pakoda",
+   "bhajiya",
+   "chips",
+   "namkeen",
+   "bhujia",
+   "fries",
+   "vada",
+   "fried",
+   "puri",
+   "mathri",
+   "wafers",
+   "kurkure"
+  ],
+  "tags": [
+   "fried"
+  ],
+  "options": [
+   {
+    "name": "Roasted chana (30 g)",
+    "kcal": 110
+   },
+   {
+    "name": "Roasted makhana",
+    "kcal": 100
+   },
+   {
+    "name": "Sprouts chaat",
+    "kcal": 120
+   },
+   {
+    "name": "Cucumber and carrot sticks with hung-curd dip",
+    "kcal": 70
+   },
+   {
+    "name": "Plain popcorn (2 cups)",
+    "kcal": 60
+   }
+  ]
+ },
+ {
+  "id": "fast_food",
+  "keywords": [
+   "pizza",
+   "burger",
+   "maggi",
+   "noodles",
+   "chowmein",
+   "shawarma",
+   "frankie",
+   "roll",
+   "fast food",
+   "junk",
+   "momos"
+  ],
+  "tags": [
+   "junk"
+  ],
+  "options": [
+   {
+    "name": "Paneer tikka with salad",
+    "kcal": 250
+   },
+   {
+    "name": "Veg sandwich on brown bread",
+    "kcal": 250
+   },
+   {
+    "name": "Steamed momos (6) with chutney",
+    "kcal": 220
+   },
+   {
+    "name": "2 moong dal chillas with curd",
+    "kcal": 280
+   },
+   {
+    "name": "Egg bhurji with 1 roti",
+    "kcal": 320,
+    "egg": true
+   }
+  ]
+ },
+ {
+  "id": "late_night",
+  "keywords": [
+   "late night",
+   "midnight",
+   "hungry",
+   "bored",
+   "night",
+   "cannot sleep",
+   "raat"
+  ],
+  "tags": [],
+  "options": [
+   {
+    "name": "A glass of water, then wait 15 minutes",
+    "kcal": 0
+   },
+   {
+    "name": "Warm toned milk",
+    "kcal": 110
+   },
+   {
+    "name": "Cucumber or carrot sticks",
+    "kcal": 40
+   },
+   {
+    "name": "Green tea or herbal tea",
+    "kcal": 2
+   },
+   {
+    "name": "Roasted chana (a small handful)",
+    "kcal": 80
+   }
+  ]
+ },
+ {
+  "id": "alcohol",
+  "keywords": [
+   "beer",
+   "whisky",
+   "whiskey",
+   "vodka",
+   "rum",
+   "wine",
+   "alcohol",
+   "party",
+   "drinks"
+  ],
+  "tags": [
+   "alcohol"
+  ],
+  "options": [
+   {
+    "name": "Soda water with lime",
+    "kcal": 5
+   },
+   {
+    "name": "Sugar-free mocktail",
+    "kcal": 40
+   },
+   {
+    "name": "Fresh lime soda, no sugar",
+    "kcal": 25
+   },
+   {
+    "name": "Eat a protein-heavy meal first, then keep to one drink",
+    "kcal": 0
+   }
+  ]
+ },
+ {
+  "id": "general",
+  "keywords": [],
+  "tags": [],
+  "options": [
+   {
+    "name": "A fruit + a small handful of nuts",
+    "kcal": 150
+   },
+   {
+    "name": "Curd with cucumber",
+    "kcal": 90
+   },
+   {
+    "name": "2 boiled eggs",
+    "kcal": 150,
+    "egg": true
+   },
+   {
+    "name": "Roasted chana (30 g)",
+    "kcal": 110
+   },
+   {
+    "name": "Sprouts salad",
+    "kcal": 120
+   },
+   {
+    "name": "A glass of chaas",
+    "kcal": 40
+   },
+   {
+    "name": "Paneer cubes (50 g)",
+    "kcal": 130
+   }
+  ]
+ }
+]

@@ -1,0 +1,37 @@
+name: arogyacharya
+description: "ArogyaCharya - a personal AI advisor for diet discipline. Promises, food log, steps and honest coaching."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.2
+  sqflite: ^2.4.0
+  path: ^1.9.0
+  shared_preferences: ^2.3.0
+  http: ^1.2.2
+  health: ^13.3.1
+  permission_handler: ^11.3.1
+  # v19 API (positional parameters). v20 changed these to named parameters.
+  flutter_local_notifications: ^19.0.0
+  timezone: ^0.10.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/aarogya_foods_v2_per100g.csv
+    - assets/foods.json
+    - assets/cooked_foods.json
+    - assets/raw_foods.json
+    - assets/packaged_foods.json
+    - assets/swaps.json
+    - assets/coach_playbook.md
